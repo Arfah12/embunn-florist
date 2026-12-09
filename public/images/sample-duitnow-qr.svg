@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="360" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF8F4"/>
+      <stop offset="100%" stop-color="#FCEBF0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="420" rx="28" fill="url(#bg)"/>
+  <rect x="14" y="14" width="332" height="392" rx="22" fill="#FFFFFF" stroke="#EAD7DD" stroke-width="2"/>
+  <!-- Top DuitNow-inspired pink badge -->
+  <rect x="92" y="30" width="176" height="34" rx="17" fill="#D82C6A"/>
+  <text x="180" y="52" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">DuitNow QR</text>
+  <text x="180" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#2C443B">EmbunnFlorist Studio</text>
+  <!-- Crisp QR Grid Art -->
+  <g transform="translate(80, 102)">
+    <rect width="200" height="200" rx="14" fill="#FFFFFF" stroke="#F0E4E7" stroke-width="2"/>
+    <!-- Finder TL -->
+    <rect x="14" y="14" width="44" height="44" rx="6" fill="#231F1E"/>
+    <rect x="21" y="21" width="30" height="30" rx="3" fill="#FFFFFF"/>
+    <rect x="28" y="28" width="16" height="16" rx="2" fill="#231F1E"/>
+    <!-- Finder TR -->
+    <rect x="142" y="14" width="44" height="44" rx="6" fill="#231F1E"/>
+    <rect x="149" y="21" width="30" height="30" rx="3" fill="#FFFFFF"/>
+    <rect x="156" y="28" width="16" height="16" rx="2" fill="#231F1E"/>
+    <!-- Finder BL -->
+    <rect x="14" y="142" width="44" height="44" rx="6" fill="#231F1E"/>
+    <rect x="21" y="149" width="30" height="30" rx="3" fill="#FFFFFF"/>
+    <rect x="28" y="156" width="16" height="16" rx="2" fill="#231F1E"/>
+    <!-- Modules -->
+    <g fill="#231F1E">
+      <rect x="70" y="16" width="10" height="10" rx="2"/><rect x="86" y="16" width="10" height="10" rx="2"/><rect x="114" y="16" width="16" height="10" rx="2"/>
+      <rect x="70" y="32" width="22" height="10" rx="2"/><rect x="102" y="32" width="10" height="10" rx="2"/><rect x="120" y="32" width="12" height="10" rx="2"/>
+      <rect x="76" y="48" width="12" height="10" rx="2"/><rect x="96" y="48" width="20" height="10" rx="2"/>
+      <rect x="16" y="70" width="12" height="12" rx="2"/><rect x="36" y="70" width="18" height="10" rx="2"/><rect x="64" y="68" width="14" height="14" rx="2"/>
+      <rect x="124" y="68" width="14" height="12" rx="2"/><rect x="148" y="70" width="12" height="12" rx="2"/><rect x="170" y="70" width="14" height="12" rx="2"/>
+      <rect x="16" y="92" width="24" height="10" rx="2"/><rect x="48" y="92" width="12" height="10" rx="2"/>
+      <rect x="140" y="92" width="18" height="10" rx="2"/><rect x="168" y="92" width="16" height="10" rx="2"/>
+      <rect x="20" y="112" width="14" height="14" rx="2"/><rect x="44" y="114" width="22" height="10" rx="2"/>
+      <rect x="128" y="114" width="14" height="12" rx="2"/><rect x="150" y="112" width="26" height="12" rx="2"/>
+      <rect x="70" y="138" width="14" height="12" rx="2"/><rect x="92" y="138" width="24" height="12" rx="2"/><rect x="126" y="138" width="14" height="12" rx="2"/>
+      <rect x="150" y="138" width="20" height="12" rx="2"/><rect x="176" y="142" width="10" height="16" rx="2"/>
+      <rect x="70" y="158" width="26" height="10" rx="2"/><rect x="106" y="158" width="12" height="14" rx="2"/><rect x="128" y="158" width="28" height="10" rx="2"/>
+      <rect x="74" y="176" width="14" height="10" rx="2"/><rect x="98" y="176" width="22" height="10" rx="2"/><rect x="132" y="176" width="16" height="10" rx="2"/><rect x="158" y="174" width="26" height="12" rx="2"/>
+    </g>
+    <!-- Center cute petal emblem -->
+    <circle cx="100" cy="100" r="24" fill="#FFFFFF" stroke="#E89BAE" stroke-width="2.5"/>
+    <circle cx="100" cy="100" r="18" fill="#FCEBF0"/>
+    <text x="100" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#2C443B">EF</text>
+  </g>
+  <text x="180" y="334" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#2C443B">Imbas atau Muat Turun QR Ini</text>
+  <text x="180" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#786F6B">Contoh QR · Tukar dengan QR rasmi di Admin → Tetapan</text>
+  <rect x="96" y="368" width="168" height="22" rx="11" fill="#F6EFE6"/>
+  <text x="180" y="383" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#2C443B">MAYBANK · 5621 0012 8899</text>
+</svg>
