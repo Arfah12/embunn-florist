@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+:root {
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
 @theme inline {
   --color-cream: #fdfbf7;
   --color-linen: #f6efe6;
@@ -10,8 +15,8 @@
   --color-gold: #c8a97e;
   --color-ink: #231f1e;
   --color-muted: #726965;
-  --font-serif: var(--font-cormorant), Georgia, serif;
-  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
 html {
